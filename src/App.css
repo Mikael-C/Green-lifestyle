@@ -7,3 +7,8 @@
 .main-content {
   flex: 1;
 }
+
+/* Space for the fixed promo banner above the header */
+.main-content {
+  padding-top: var(--promo-height, 0px);
+}

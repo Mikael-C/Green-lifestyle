@@ -55,7 +55,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   const isMultiColor = colors && colors.length > 1;
   const displayImage = isFlipped && backImage ? backImage : image;
 
-  const discountedPrice = price * 0.90;
+  const discountedPrice = price * 0.80;
 
   const handleAddToCart = () => {
     if (!selectedSize) {
@@ -103,7 +103,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           ) : (
             <span className="product-badge" style={{ position: 'static' }}>NEW</span>
           )}
-          {!isSoldOut && <span className="product-badge discount-badge" style={{ position: 'static', backgroundColor: '#e74c3c' }}>-10%</span>}
+          {!isSoldOut && <span className="product-badge discount-badge" style={{ position: 'static', backgroundColor: '#e74c3c' }}>-20%</span>}
         </div>
         <motion.img
           key={displayImage}

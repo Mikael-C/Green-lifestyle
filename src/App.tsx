@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
+import { PromoBanner } from './components/layout/PromoBanner';
 import { Home } from './pages/Home';
 import { Products } from './pages/Products';
 import { About } from './pages/About';
@@ -31,6 +32,7 @@ const App: React.FC = () => {
         <Router>
           <ScrollToTop />
           <div className="app-wrapper">
+            <PromoBanner />
             <Header />
             <CartDrawer />
             <main className="main-content">
