@@ -31,8 +31,8 @@ const featuredProducts = [
   { id: 2,  name: 'Green Revolution Tees',     price: 65000.00, image: prod2, colors: ['#111111'] },
   { id: 8,  name: 'Green Revolution Tees',     price: 65000.00, image: prod8, colors: ['#FFFFFF'] },
   // Galaxy Edition Tank Top
-  { id: 3,  name: 'Galaxy Edition Tank Top',   price: 60000.00, image: prod3, colors: ['#111111'] },
-  { id: 7,  name: 'Galaxy Edition Tank Top',   price: 60000.00, image: prod7, colors: ['#FFFFFF'] },
+  { id: 3,  name: 'Galaxy Edition Tank Top',   price: 60000.00, image: prod3, colors: ['#111111'], isSoldOut: true },
+  { id: 7,  name: 'Galaxy Edition Tank Top',   price: 60000.00, image: prod7, colors: ['#FFFFFF'], isSoldOut: true },
 ];
 
 const heroSlides = [
@@ -132,6 +132,7 @@ export const Home: React.FC = () => {
               backImage={(product as any).backImage}
               bg={(product as any).bg}
               colors={(product as any).colors}
+              isSoldOut={(product as any).isSoldOut}
               delay={index * 0.1}
             />
           ))}

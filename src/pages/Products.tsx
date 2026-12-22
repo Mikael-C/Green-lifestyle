@@ -63,21 +63,21 @@ const allProducts: Product[] = [
   { id: 8,  name: 'Green Revolution Tees',   price: 65000.00, image: prod8, colors: ['#FFFFFF'] },
 
   // Galaxy Edition Tank Top — black (prod3) & white (prod7)
-  { id: 3,  name: 'Galaxy Edition Tank Top', price: 60000.00, image: prod3, colors: ['#111111'] },
-  { id: 7,  name: 'Galaxy Edition Tank Top', price: 60000.00, image: prod7, colors: ['#FFFFFF'] },
+  { id: 3,  name: 'Galaxy Edition Tank Top', price: 60000.00, image: prod3, colors: ['#111111'], isSoldOut: true },
+  { id: 7,  name: 'Galaxy Edition Tank Top', price: 60000.00, image: prod7, colors: ['#FFFFFF'], isSoldOut: true },
 
   // Chain Tee — white & black
   { id: 16, name: 'Green Lifestyle Chain Tee', price: 45000.00, image: chainFront, backImage: crosshairBack, bg: 'white', colors: ['#FFFFFF'] },
   { id: 22, name: 'Green Lifestyle Chain Tee', price: 45000.00, image: chainBlackFront, backImage: chainBlackBack, colors: ['#111111'] },
 
   // Green Lifestyle Tee — black & white
-  { id: 19, name: 'Green Lifestyle Tee', price: 45000.00, image: greenLifestyleTeeFront, backImage: greenLifestyleTeeBack, colors: ['#111111'] },
+  { id: 19, name: 'Green Lifestyle Tee', price: 45000.00, image: greenLifestyleTeeFront, backImage: greenLifestyleTeeBack, colors: ['#111111'], isSoldOut: true },
   { id: 20, name: 'Green Lifestyle Tee', price: 45000.00, image: greenLifestyleTeeWhiteFront, backImage: greenLifestyleTeeWhiteBack, bg: 'white', colors: ['#FFFFFF'] },
 
   // Alien Lux — black & white & green variants (separate cards)
   { id: 17, name: 'Alien Lux', price: 45000.00, image: alienLuxBlackFront, backImage: alienLuxBlackBack, colors: ['#111111'], isSoldOut: true },
   { id: 18, name: 'Alien Lux', price: 45000.00, image: alienLuxWhiteFront, backImage: alienLuxWhiteBack, bg: 'white', colors: ['#FFFFFF'] },
-  { id: 21, name: 'Alien Lux', price: 45000.00, image: alienLuxGreenFront, backImage: alienLuxGreenBack, colors: ['#00A859'] },
+  { id: 21, name: 'Alien Lux', price: 45000.00, image: alienLuxGreenFront, backImage: alienLuxGreenBack, colors: ['#00A859'], isSoldOut: true },
 
   // Zero Panic Tees — black
   { id: 13, name: 'Zero Panic Tees',         price: 60000.00, image: img2416, colors: ['#111111'], isSoldOut: true },
